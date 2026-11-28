@@ -3,5 +3,5 @@ bt_public_key: "your-key"
 bt_private_key: "your-key"
 
 # production:
-#   stripe_api_key: REDACTED_SECRET
-#   stripe_publishable_key: REDACTED_SECRET
+#   stripe_api_key: sk_test_REPLACE_ME
+#   stripe_publishable_key: pk_test_REPLACE_ME
